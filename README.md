@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a homelab<br>👯 I’m looking to collaborate on hackathons<br>🤝 I’m looking for help with finding new people and projects to be a part of <br>🌱 I’m currently learning React, C++, and Flutter<br>💬 Ask me about my art<br>⚡ Fun fact I am an artist in my free time
+🔭 I’m currently working on a homelab<br>👯 I’m looking to collaborate on hackathons<br>🤝 I’m looking for help with finding new people and projects to be a part of <br>🌱 I’m currently learning Digital Design, Operating Systems and Networking Principles<br>💬 Ask me about my art<br>⚡ Fun fact I am an artist in my free time
 
 
 # 💻 Tech Stack:
